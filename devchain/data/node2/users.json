@@ -1,0 +1,11 @@
+{
+  "balzac.hono": {
+    "firstName": "balzac",
+    "lastName": "hono",
+    "email": "ntsakpekossihonore@gmail.com",
+    "phone": "",
+    "salt": "36862e8241226fafeec1bd51dde5b4d8",
+    "hash": "2580af5ffdace7343de6ca81d9f51ee2fe50ba157b11e85b5d78195756bc509de3e6f2e6758b05b2224f493054b3ffe96091e6534602e80542dcb8749960a3dc",
+    "createdAt": "2026-12-10T19:07:02.212Z"
+  }
+}
